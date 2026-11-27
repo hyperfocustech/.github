@@ -3,17 +3,22 @@
 # hyperfocus.tech
 
 Your video ad team owns the taste. Hyperfocus runs the creative loop.
+From tracking rising HYPERPATTERNS™ on TikTok & Meta to weekly content plans, creator briefs & creative ops.
 
-Hyperfocus is the Creative Superintelligence platform, built on 200,000+ videos and $500M+ in tracked sales, running Research, Content Plan & Creative Ops so more of your paid ads and creator videos become winners.
+Built on 200,000+ videos and $500M+ in tracked sales.
 
-How the loop works:
-- 01 · Research: Tracks rising HYPERPATTERNS™ across TikTok and Meta daily, showing the hook, format, audience sentiment, and sales trajectory before patterns fatigue.
-- 02 · Content plan: Turns rising patterns into a weekly content plan, creator briefs, and timecoded editor scripts checked against brand and legal rules before filming.
-- 03 · Creative Ops: Runs frame-by-frame cut checks against the locked script before launch, automates verified launches into Meta Ads, TikTok Ads, and TikTok Shop, and ties live ROAS, Hook Rate, and GMV back into next week's plan.
+The Creative Loop
+- 01 · Research: See which video patterns (HYPERPATTERNS™) are rising in your niche right now. For every pattern, you see the hook, the angle, who is on camera, and how many days it has left before it fatigues.
+- 02 · Content Plan: Turn rising HYPERPATTERNS™ into your weekly content plan: concepts, creator briefs, and scripts checked against your brand book before anything goes to shoot.
+- 03 · Creative Ops: Check every cut against the approved script before launch, push verified videos live on Meta & TikTok, and tie revenue back into next week's plan.
 
-Made for global teams. Real creators film and real editors cut. Zero AI avatars.
+Hyperfocus Technology: Our foundational model & creative ontology
+Built in-house. Understanding why an ad sells and which HYPERPATTERNS™ are growing right now sits behind every step of the creative loop.
+- OMNI model: Watches thousands of trending TikTok and Meta videos every hour across 200+ signals: shots, sound, on-screen offers, buyer comments, and live sales.
+- Creative ontology: 1,000+ tags covering every ad element. No black box: every video is tagged the same way so you see why it sells.
+- HYPERPATTERNS™: Groups videos by the same Hook × Creator × Commerce formula, showing why a format sells, what is rising now, and what already burned out.
 
-SOC 2 Type II on Google Cloud · GDPR · EU AI Act · NVIDIA Inception Member · TikTok Shop Partner
+SOC 2 Type II on Google Cloud · GDPR · CCPA · EU AI Act · HIPAA · NVIDIA Inception Member · TikTok Shop Partner
 
 ---
 
